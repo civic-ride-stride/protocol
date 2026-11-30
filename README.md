@@ -18,7 +18,7 @@ publish counts that a city, a researcher or a neighbour can check.
 > relay**, `wss://relay.ring-ring.nu`, in the shape FORMAT.md proposes: Ring-Ring's
 > V2 archive, 2015–2024, rides per street and strides per district, signed by
 > `npub1qelm78580jyv3f4m2qp4gy5pasxnp57unggzcguj22rltew3xdrsfhl9zl`
-> (*CIVIC Ride & Stride · Ring-Ring®*). Not yet on the public relays.
+> (*CIVIC Ride & Stride · Ring-Ring®*). ~~Not yet on the public relays.~~
 >
 > *13 November 2026:* beside it, on the same relay: speed and waiting per
 > street, the messages to smart traffic lights, origin and destination per
@@ -26,7 +26,12 @@ publish counts that a city, a researcher or a neighbour can check.
 > or ferry, an overview of the whole country, and the commuting window per
 > distance. Every message carries its recipe, and every series was tested for
 > the ways a figure under ten people could come back out before it went out
-> ([RULES.md](RULES.md), rules 10–13). The public relays are the next step.
+> ([RULES.md](RULES.md), rules 10–13). ~~The public relays are the next step.~~
+>
+> *30 November 2026:* **on the public relays.** The series are readable from
+> `wss://nos.lol` and `wss://relay.primal.net` as well as our own relay, signed
+> by the same key: anyone can read them back without asking us. A figure a
+> stranger cannot check is not published, only announced.
 
 ## In one paragraph
 
